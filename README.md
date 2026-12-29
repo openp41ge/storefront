@@ -11,3 +11,12 @@ An extension's folder holds its manifest (`extension.json`), its card's page, it
 openp41ge/apps, `plans/2026-12-29-extension-format.md`.
 
 - `diagram/`: diagrams your AI draws: flows, sequences, mind maps, timelines, trees and quadrants.
+
+## Your own storefront
+
+    npm create @openp41ge/storefront my-cards
+
+makes one, with an example extension to start from; `npx @openp41ge/create-storefront check` checks
+it as openp41ge will before installing anything from it. The package is `packages/create-storefront/`
+(folders with no `extension.json` aren't extensions). Its `test/cases.json` holds an example of every
+rule, which openp41ge's own tests run too.
